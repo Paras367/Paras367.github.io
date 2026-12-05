@@ -1,3 +1,8 @@
+<-- Paras Dhiman -->
+<-- Paras367 -->
+<-- Official Portfolio -->
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,20 +18,32 @@
 <link rel="canonical" href="https://paras367.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  
-  
+<link rel="preconnect" href="https://api.github.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
-  
+
 <link rel="icon" href="favicon.svg" type="image/x-icon">
 
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="geo.region" content="IN">
 <meta name="geo.placename" content="India">
+
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paras367.github.io/">
+<meta property="og:title" content="Paras Dhiman (CyberVex) — Privacy-First AI Engineer & Founder">
+<meta property="og:description" content="Browser-native AI, premium e-commerce and public-interest archives. Founder of SoftwareLabs & BEVENU.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Paras Dhiman","alternateName":"CyberVex","url":"https://paras367.github.io/","email":"mailto:dhimanparas605@gmail.com","jobTitle":"Privacy-First AI Engineer & Founder","address":{"@type":"PostalAddress","addressLocality":"Chandigarh","addressCountry":"IN"},"sameAs":["https://github.com/Paras367","https://www.instagram.com/official_parasd1"]}
+</script>
 
 <style>
   :root{
@@ -219,7 +236,7 @@
   .privacy-note i{ color: #4E85BF; animation: pulse-dot 1.8s ease-in-out infinite; flex-shrink:0; }
   .about-list{ list-style:none; display:flex; flex-direction:column; gap:14px; margin-bottom:30px; }
   .about-list li{ position:relative; padding-left:32px; color:var(--c-muted); font-size:.9rem; line-height:1.6; display:flex; align-items:flex-start; gap:12px; }
-  .about-list li i{ 
+  .about-list li i{
     width: 20px; height: 20px; display:flex; align-items:center; justify-content:center;
     background: linear-gradient(90deg,#89AACC,#4E85BF);
     -webkit-background-clip:text; background-clip:text; color:transparent;
@@ -289,7 +306,7 @@
   /* ============ GITHUB INTEGRATION ============ */
   .github-feed { background: var(--c-bg); padding: 64px 0; }
   @media(min-width: 768px) { .github-feed { padding: 96px 0; } }
-  
+
   .github-profile-card {
     display: flex; flex-direction: column; gap: 24px;
     padding: 32px; border-radius: 24px; background: var(--c-surface);
@@ -419,7 +436,7 @@
   .socials a:hover{ color:var(--c-text); }
   .avail{ display:flex; align-items:center; gap:8px; font-size:.78rem; color:var(--c-muted); }
   .avail i{ color: #4caf6b; animation: pulse-dot 1.8s ease-in-out infinite; }
-  
+
   .made-mark{ display:inline-flex; align-items:center; gap:6px; font-size:.72rem; color:var(--c-muted); }
   .made-mark i{ color: #4E85BF; animation: diya-flicker 2.4s ease-in-out infinite; }
 
@@ -430,13 +447,39 @@
   @media (prefers-reduced-motion: reduce){
     *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; }
   }
+
+
+  .fallback-anim{ background:linear-gradient(120deg,#05070d,#0b1a2e 45%,#05070d); background-size:200% 200%; animation:gradient-shift 14s ease infinite; }
+  .fallback-anim video{ display:none; }
+
+  .readme-content.rendered{ white-space:normal; max-height:420px; }
+  .readme-content.rendered.open{ max-height:none; }
+  .readme-content.rendered h1,.readme-content.rendered h2,.readme-content.rendered h3{ font-family:var(--font-display); font-weight:400; color:var(--c-text); margin:18px 0 8px; line-height:1.2; }
+  .readme-content.rendered h1{ font-size:1.6rem; } .readme-content.rendered h2{ font-size:1.3rem; } .readme-content.rendered h3{ font-size:1.1rem; }
+  .readme-content.rendered p{ margin:0 0 12px; }
+  .readme-content.rendered a{ color:#89AACC; text-decoration:underline; text-underline-offset:3px; }
+  .readme-content.rendered img{ max-width:100%; height:auto; display:inline-block; border-radius:8px; }
+  .readme-content.rendered ul,.readme-content.rendered ol{ margin:0 0 12px 20px; }
+  .readme-content.rendered code{ background:hsl(var(--stroke)); padding:2px 6px; border-radius:6px; font-size:.85em; color:hsl(0 0% 88%); }
+  .readme-content.rendered pre{ background:hsl(var(--stroke) / .6); padding:14px; border-radius:12px; overflow:auto; margin:0 0 12px; white-space:pre; }
+  .readme-content.rendered pre code{ background:none; padding:0; }
+  .readme-content.rendered table{ border-collapse:collapse; display:block; overflow:auto; margin-bottom:12px; }
+  .readme-content.rendered td,.readme-content.rendered th{ border:1px solid var(--c-stroke); padding:6px 10px; }
+  .readme-content.rendered .anchor{ display:none; }
+  .readme-actions{ display:flex; gap:20px; align-items:center; flex-wrap:wrap; margin-top:16px; }
+  .readme-actions a,.readme-actions button{ display:inline-flex; align-items:center; gap:8px; font-size:.85rem; color:#4E85BF; }
+  .gh-langs{ margin-top:18px; }
+  .gh-note{ color:var(--c-muted); font-size:.9rem; padding:8px 0; }
+
+  .radha-end{ position:relative; z-index:10; text-align:center; margin-top:28px; font-family:'Tiro Devanagari Hindi',var(--font-display),serif;
+    font-size:1.05rem; letter-spacing:.06em; color:hsl(0 0% 96% / .62); }
 </style>
 </head>
 <body>
 
-<!-- ============ LOADING SCREEN ============ -->
+
 <div id="loading-screen">
-  <div class="load-top"><i class="fa-solid fa-code"></i> CyberVex — Portfolio</div>
+  <div class="load-top"><i class="fa-solid fa-code"></i>(Paras Dhiman)CyberVex — Portfolio</div>
   <div class="load-mid"><div class="load-word" id="loadWord">Code</div></div>
   <div class="load-bottom">
     <div class="load-count" id="loadCount">000</div>
@@ -444,7 +487,7 @@
   </div>
 </div>
 
-<!-- ============ NAVBAR ============ -->
+
 <nav class="floating">
   <div class="nav-pill" id="navPill">
     <div class="nav-logo"><span>PD</span></div>
@@ -460,10 +503,10 @@
   </div>
 </nav>
 
-<!-- ============ HERO ============ -->
+
 <section class="hero" id="home">
   <div class="hero-video-wrap">
-    <video id="heroVideo" autoplay muted loop playsinline
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata"
       poster="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=2000&q=80"></video>
   </div>
   <div class="hero-overlay"></div>
@@ -490,7 +533,7 @@
   </div>
 </section>
 
-<!-- ============ ABOUT ============ -->
+
 <section class="about" id="about">
   <div class="wrap about-grid">
     <div class="about-media">
@@ -518,7 +561,6 @@
   </div>
 </section>
 
-<!-- ============ SELECTED WORKS ============ -->
 <section class="works" id="work">
   <div class="wrap">
     <div class="sec-head">
@@ -618,7 +660,7 @@
   </div>
 </section>
 
-<!-- ============ TECH STACK ============ -->
+
 <section class="stack" id="stack">
   <div class="wrap">
     <div class="sec-head">
@@ -677,7 +719,6 @@
   </div>
 </section>
 
-<!-- ============ GITHUB LIVE FEED ============ -->
 <section class="github-feed" id="github">
   <div class="wrap">
     <div class="sec-head">
@@ -690,14 +731,14 @@
 
     <div id="github-profile-container" style="opacity: 0; transform: translateY(30px); margin-bottom: 48px;"></div>
     <div id="github-readme-container" style="opacity: 0; transform: translateY(30px); margin-bottom: 48px;"></div>
-    
+
     <div class="bento" id="github-repos-container" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
-      <!-- Repositories will be injected here via JS -->
+
     </div>
   </div>
 </section>
 
-<!-- ============ JOURNAL ============ -->
+
 <section class="journal">
   <div class="wrap">
     <div class="sec-head">
@@ -790,7 +831,7 @@
 </section>
 
 <footer class="footer" id="contact">
-  <div class="footer-video-wrap"><video id="footerVideo" autoplay muted loop playsinline></video></div>
+  <div class="footer-video-wrap"><video id="footerVideo" autoplay muted loop playsinline preload="none"></video></div>
   <div class="footer-overlay"></div>
 
   <div class="marquee-wrap">
@@ -820,6 +861,8 @@
       <div class="avail"><i class="fa-solid fa-circle"></i> Available for collaboration</div>
     </div>
   </div>
+
+  <div class="radha-end" lang="hi">🙏 राधा स्वामी जी 🙏</div>
 </footer>
 
 <script>
@@ -868,18 +911,62 @@ gsap.registerPlugin(ScrollTrigger);
   requestAnimationFrame(tick);
 })();
 
+
+const MUX_SRC = "https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8";
+
+const FALLBACK_VIDEOS = [
+  "https://www.w3schools.com/howto/rain.mp4",
+  "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+];
+
+function useFallbackVideo(video, i){
+  i = i || 0;
+  const wrap = video.parentElement;
+  if(i >= FALLBACK_VIDEOS.length){ wrap.classList.add('fallback-anim'); return; }
+  video.onerror = () => useFallbackVideo(video, i + 1);
+  video.removeAttribute('src');
+  video.src = FALLBACK_VIDEOS[i];
+  video.load();
+  const p = video.play();
+  if(p && p.catch) p.catch(()=>{});
+}
+
 function setupHls(video){
-  const src = "https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8";
+  let ok = false, failed = false, hls = null;
+  const fail = () => {
+    if(ok || failed) return;
+    failed = true;
+    if(hls){ try{ hls.destroy(); }catch(e){} }
+    useFallbackVideo(video, 0);
+  };
+  video.addEventListener('playing', () => { ok = true; }, { once:true });
+  setTimeout(() => { if(!ok) fail(); }, 7000);   
+
   if(window.Hls && Hls.isSupported()){
-    const hls = new Hls();
-    hls.loadSource(src);
+    hls = new Hls();
+    hls.on(Hls.Events.ERROR, (e, data) => { if(data && data.fatal) fail(); });
+    hls.loadSource(MUX_SRC);
     hls.attachMedia(video);
   } else if(video.canPlayType('application/vnd.apple.mpegurl')){
-    video.src = src;
+    video.addEventListener('error', fail);
+    video.src = MUX_SRC;
+  } else {
+    fail();
   }
 }
 setupHls(document.getElementById('heroVideo'));
-setupHls(document.getElementById('footerVideo'));
+
+
+(function(){
+  const fv = document.getElementById('footerVideo');
+  const footer = document.getElementById('contact');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries => {
+      if(entries[0].isIntersecting){ setupHls(fv); io.disconnect(); }
+    }, { rootMargin:'600px 0px' });
+    io.observe(footer);
+  } else { setupHls(fv); }
+})();
 
 function initHeroEntrance(){
   const tl = gsap.timeline({ defaults:{ ease:'power3.out' } });
@@ -914,6 +1001,21 @@ function initHeroEntrance(){
       link.classList.add('active');
     });
   });
+
+
+  if('IntersectionObserver' in window){
+    const map = {};
+    links.forEach(l => { map[l.getAttribute('href').slice(1)] = l; });
+    const spy = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if(en.isIntersecting && map[en.target.id]){
+          links.forEach(l => l.classList.remove('active'));
+          map[en.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    Object.keys(map).forEach(id => { const s = document.getElementById(id); if(s) spy.observe(s); });
+  }
 })();
 
 function revealOnScroll(selector, vars){
@@ -980,90 +1082,137 @@ document.querySelectorAll('.stat-num').forEach(el=>{
   gsap.to(track, { xPercent:-50, duration:40, ease:'none', repeat:-1 });
 })();
 
-// ============ GITHUB LIVE API INTEGRATION ============
-(function(){
-  const username = 'Paras367'; // Update this if your GitHub username is different
-  const profileContainer = document.getElementById('github-profile-container');
-  const readmeContainer = document.getElementById('github-readme-container');
-  const reposContainer = document.getElementById('github-repos-container');
 
-  // 1. Fetch Profile
-  fetch(`https://api.github.com/users/${username}`)
-    .then(res => res.json())
-    .then(user => {
-      profileContainer.innerHTML = `
-        <div class="github-profile-card">
-          <img src="${user.avatar_url}" alt="${user.login}" class="github-avatar">
-          <div class="github-info">
-            <h3>${user.name || user.login} <span style="font-size:0.6em; color:var(--c-muted); font-family:var(--font-body);">@${user.login}</span></h3>
-            <p>${user.bio || 'Building privacy-first AI and edge-native web experiences.'}</p>
-            <div class="github-stats-row">
-              <div class="github-stat-item"><i class="fa-solid fa-folder-open"></i> ${user.public_repos} Repositories</div>
-              <div class="github-stat-item"><i class="fa-solid fa-users"></i> ${user.followers} Followers</div>
-              <div class="github-stat-item"><i class="fa-solid fa-location-dot"></i> ${user.location || 'India'}</div>
-            </div>
+(function(){
+  const username = 'Paras367';
+  const API = 'https://api.github.com';
+  const profileContainer = document.getElementById('github-profile-container');
+  const readmeContainer  = document.getElementById('github-readme-container');
+  const reposContainer   = document.getElementById('github-repos-container');
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const reveal = el => gsap.to(el, { opacity:1, y:0, duration:1, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 92%', once:true } });
+
+ 
+  async function gh(path, key, asHtml){
+    const ck = 'ghc_' + key, now = Date.now();
+    try{ const c = JSON.parse(sessionStorage.getItem(ck) || 'null'); if(c && now - c.t < 600000) return c.d; }catch(e){}
+    const r = await fetch(API + path, { headers:{ Accept: asHtml ? 'application/vnd.github.html+json' : 'application/vnd.github+json' } });
+    if(r.status === 404) return null;
+    if(!r.ok) throw new Error(r.status === 403 ? 'rate' : 'http');
+    const d = asHtml ? await r.text() : await r.json();
+    try{ sessionStorage.setItem(ck, JSON.stringify({ t:now, d })); }catch(e){}
+    return d;
+  }
+
+
+  function cleanReadme(html){
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    doc.querySelectorAll('script,iframe,style,object,embed,form,link,meta,base').forEach(n => n.remove());
+    const raw = `https://raw.githubusercontent.com/${username}/${username}/HEAD/`;
+    const blob = `https://github.com/${username}/${username}/blob/HEAD/`;
+    doc.body.querySelectorAll('*').forEach(n => {
+      [...n.attributes].forEach(a => { if(/^on/i.test(a.name)) n.removeAttribute(a.name); });
+      const src = n.getAttribute('src'), href = n.getAttribute('href');
+      if(src != null){
+        if(/^\s*(javascript|data:text)/i.test(src)) n.removeAttribute('src');
+        else if(!/^(https?:)?\/\//i.test(src)) n.setAttribute('src', raw + src.replace(/^\.?\//,''));
+      }
+      if(href != null){
+        if(/^\s*javascript/i.test(href)) n.removeAttribute('href');
+        else if(href.startsWith('#')) n.removeAttribute('href');
+        else if(!/^(https?:|mailto:)/i.test(href)) n.setAttribute('href', blob + href.replace(/^\.?\//,''));
+      }
+      if(n.tagName === 'A'){ n.target = '_blank'; n.rel = 'noopener noreferrer'; }
+      if(n.tagName === 'IMG'){ n.loading = 'lazy'; n.removeAttribute('width'); n.removeAttribute('height'); }
+    });
+    return doc.body.innerHTML;
+  }
+
+  const profileFail = msg => {
+    profileContainer.innerHTML = `<div class="github-profile-card"><div class="github-info"><h3>@${esc(username)}</h3><p>${esc(msg)}</p><a href="https://github.com/${esc(username)}" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-brands fa-github"></i> Open GitHub profile ↗</a></div></div>`;
+    reveal(profileContainer);
+  };
+
+
+  gh(`/users/${username}`, 'user').then(user => {
+    if(!user){ profileFail('Profile not found.'); return; }
+    profileContainer.innerHTML = `
+      <div class="github-profile-card">
+        <img src="${esc(user.avatar_url)}" alt="${esc(user.login)}" class="github-avatar" width="96" height="96">
+        <div class="github-info">
+          <h3>${esc(user.name || user.login)} <span style="font-size:0.6em; color:var(--c-muted); font-family:var(--font-body);">@${esc(user.login)}</span></h3>
+          <p>${esc(user.bio || 'Building privacy-first AI and edge-native web experiences.')}</p>
+          <div class="github-stats-row">
+            <div class="github-stat-item"><i class="fa-solid fa-folder-open"></i> ${esc(user.public_repos)} Repositories</div>
+            <div class="github-stat-item"><i class="fa-solid fa-users"></i> ${esc(user.followers)} Followers</div>
+            <div class="github-stat-item"><i class="fa-solid fa-location-dot"></i> ${esc(user.location || 'India')}</div>
           </div>
         </div>
-      `;
-      gsap.to(profileContainer, { opacity: 1, y: 0, duration: 1, ease: [0.25, 0.1, 0.25, 1], scrollTrigger: { trigger: profileContainer, start: 'top 88%', once: true } });
-    });
+      </div>`;
+    reveal(profileContainer);
+  }).catch(e => profileFail(e.message === 'rate' ? 'GitHub API limit reached for now — please check back shortly.' : 'Could not load live GitHub data right now.'));
 
-  // 2. Fetch README
-  fetch(`https://raw.githubusercontent.com/${username}/${username}/main/README.md`)
-    .then(res => {
-      if(!res.ok) throw new Error('No README');
-      return res.text();
-    })
-    .then(text => {
-      const cleanText = text.replace(/^#{1,6}\s/gm, '').replace(/!\[.*?\]\(.*?\)/g, '').substring(0, 800);
+
+  gh(`/repos/${username}/${username}/readme`, 'readme', true).then(html => {
+    if(!html){
+      readmeContainer.innerHTML = `<div class="github-readme-card"><h4><i class="fa-solid fa-file-code"></i> Profile README</h4><div class="readme-content" style="color:var(--c-muted);">No profile README found. Create a repository named "${esc(username)}" with a README.md to display it here.</div></div>`;
+    } else {
       readmeContainer.innerHTML = `
         <div class="github-readme-card">
           <h4><i class="fa-solid fa-file-code"></i> Profile README Preview</h4>
-          <div class="readme-content">${cleanText}${text.length > 800 ? '...' : ''}</div>
-          <a href="https://github.com/${username}/${username}" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; margin-top:16px; font-size:0.85rem; color:#4E85BF; text-decoration:none;">
-            View full README on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      `;
-      gsap.to(readmeContainer, { opacity: 1, y: 0, duration: 1, ease: [0.25, 0.1, 0.25, 1], scrollTrigger: { trigger: readmeContainer, start: 'top 88%', once: true } });
-    })
-    .catch(() => {
-      readmeContainer.innerHTML = `
-        <div class="github-readme-card">
-          <h4><i class="fa-solid fa-file-code"></i> Profile README</h4>
-          <div class="readme-content" style="color:var(--c-muted);">No profile README found. Create a repository named "${username}" with a README.md to display it here.</div>
-        </div>
-      `;
-      gsap.to(readmeContainer, { opacity: 1, y: 0, duration: 1, ease: [0.25, 0.1, 0.25, 1], scrollTrigger: { trigger: readmeContainer, start: 'top 88%', once: true } });
-    });
+          <div class="readme-content rendered" id="readmeBody">${cleanReadme(html)}</div>
+          <div class="readme-actions">
+            <button type="button" id="readmeToggle"><i class="fa-solid fa-expand"></i> Expand</button>
+            <a href="https://github.com/${esc(username)}/${esc(username)}" target="_blank" rel="noopener">View full README on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>`;
+      const body = document.getElementById('readmeBody'), tg = document.getElementById('readmeToggle');
+      tg.addEventListener('click', () => {
+        const open = body.classList.toggle('open');
+        tg.innerHTML = open ? '<i class="fa-solid fa-compress"></i> Collapse' : '<i class="fa-solid fa-expand"></i> Expand';
+        ScrollTrigger.refresh();
+      });
+    }
+    reveal(readmeContainer);
+  }).catch(() => {
+    readmeContainer.innerHTML = `<div class="github-readme-card"><h4><i class="fa-solid fa-file-code"></i> Profile README</h4><div class="readme-content" style="color:var(--c-muted);">Could not load the README right now.</div></div>`;
+    reveal(readmeContainer);
+  });
 
-  // 3. Fetch Repositories
-  fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=6`)
-    .then(res => res.json())
-    .then(repos => {
-      let html = '';
-      repos.forEach(repo => {
-        html += `
-          <a href="${repo.html_url}" target="_blank" rel="noopener" class="github-repo-card" style="opacity:0; transform:translateY(30px); text-decoration:none; color:inherit;">
-            <div>
-              <div class="repo-name"><i class="fa-solid fa-code-branch"></i> ${repo.name}</div>
-              <div class="repo-desc">${repo.description || 'No description provided.'}</div>
-            </div>
-            <div class="repo-meta">
-              <span><i class="fa-solid fa-star"></i> ${repo.stargazers_count}</span>
-              <span><i class="fa-solid fa-circle" style="font-size:8px;"></i> ${repo.language || 'Code'}</span>
-              <span><i class="fa-regular fa-clock"></i> ${new Date(repo.updated_at).toLocaleDateString()}</span>
-            </div>
-          </a>
-        `;
-      });
-      reposContainer.innerHTML = html;
-      
-      gsap.to('.github-repo-card', {
-        opacity: 1, y: 0, duration: 1, ease: [0.25, 0.1, 0.25, 1], stagger: 0.08,
-        scrollTrigger: { trigger: reposContainer, start: 'top 88%', once: true }
-      });
-    });
+  gh(`/users/${username}/repos?sort=updated&per_page=100`, 'repos').then(all => {
+    const repos = (all || []).filter(r => !r.fork);
+    if(!repos.length){ reposContainer.innerHTML = '<div class="gh-note">No public repositories to show yet.</div>'; return; }
+
+    reposContainer.innerHTML = repos.slice(0,6).map(repo => `
+      <a href="${esc(repo.html_url)}" target="_blank" rel="noopener" class="github-repo-card" style="opacity:0; transform:translateY(30px); text-decoration:none; color:inherit;">
+        <div>
+          <div class="repo-name"><i class="fa-solid fa-code-branch"></i> ${esc(repo.name)}</div>
+          <div class="repo-desc">${esc(repo.description || 'No description provided.')}</div>
+        </div>
+        <div class="repo-meta">
+          <span><i class="fa-solid fa-star"></i> ${esc(repo.stargazers_count)}</span>
+          <span><i class="fa-solid fa-circle" style="font-size:8px;"></i> ${esc(repo.language || 'Code')}</span>
+          <span><i class="fa-regular fa-clock"></i> ${esc(new Date(repo.updated_at).toLocaleDateString())}</span>
+        </div>
+      </a>`).join('');
+    gsap.to('.github-repo-card', { opacity:1, y:0, duration:1, ease:'power2.out', stagger:0.08,
+      scrollTrigger:{ trigger:reposContainer, start:'top 92%', once:true } });
+
+    const lc = {}; repos.forEach(r => { if(r.language) lc[r.language] = (lc[r.language]||0) + 1; });
+    const top = Object.entries(lc).sort((a,b) => b[1]-a[1]).slice(0,8);
+    if(top.length){
+      const stars = repos.reduce((a,r) => a + r.stargazers_count, 0);
+      const box = document.createElement('div');
+      box.className = 'gh-langs';
+      box.style.cssText = 'grid-column:1/-1;';
+      box.innerHTML = `<div class="chips">${top.map(([n,c]) => `<span class="chip"><i class="fa-solid fa-code"></i> ${esc(n)} · ${c}</span>`).join('')}<span class="chip"><i class="fa-solid fa-star"></i> ${stars} total stars</span></div>`;
+      reposContainer.appendChild(box);
+    }
+    ScrollTrigger.refresh();
+  }).catch(e => {
+    reposContainer.innerHTML = `<div class="gh-note">${e.message === 'rate' ? 'GitHub API limit reached for now — please check back shortly.' : 'Could not load repositories right now.'} <a href="https://github.com/${esc(username)}?tab=repositories" target="_blank" rel="noopener" style="color:#4E85BF;">Browse on GitHub ↗</a></div>`;
+  });
 })();
 </script>
 </body>
